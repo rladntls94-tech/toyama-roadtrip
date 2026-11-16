@@ -266,7 +266,7 @@ function chip(label, pressed, onClick){
   const b = document.createElement("button");
   b.className = "chip"; b.type = "button"; b.textContent = label;
   b.setAttribute("aria-pressed", pressed ? "true" : "false");
-  b.addEventListener("click", onClick);
+  b.addEventListener("click", () => { onClick(); toTop(); });
   return b;
 }
 function renderChips(){
@@ -278,6 +278,10 @@ function renderChips(){
   KINDS.forEach(n => K.append(chip(n, kind === n, () => { kind = n; update(); })));
   $("#snowOnly").setAttribute("aria-pressed", snowOnly);
   $("#picksOnly").setAttribute("aria-pressed", picksOnly);
+}
+function toTop(){
+  const y = $("main").getBoundingClientRect().top + window.scrollY - $(".bar").offsetHeight;
+  if (window.scrollY > y) window.scrollTo({top: y, behavior: "smooth"});
 }
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const enc = encodeURIComponent;
@@ -325,8 +329,8 @@ function update(){
   $("#count").textContent = `${list.length}곳` + (picks.size ? ` · 찜 ${picks.size}곳` : "");
 }
 
-$("#snowOnly").addEventListener("click", () => { snowOnly = !snowOnly; update(); });
-$("#picksOnly").addEventListener("click", () => { picksOnly = !picksOnly; update(); });
+$("#snowOnly").addEventListener("click", () => { snowOnly = !snowOnly; update(); toTop(); });
+$("#picksOnly").addEventListener("click", () => { picksOnly = !picksOnly; update(); toTop(); });
 $("#grid").addEventListener("click", e => {
   const b = e.target.closest(".star"); if (!b) return;
   const id = b.dataset.id;
