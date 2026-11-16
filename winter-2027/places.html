@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>호쿠리쿠 1월, 골라 가는 곳 모음</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="호쿠리쿠 1월, 골라 가는 곳 모음">
+<meta property="og:description" content="가나자와·가가 온천·도야마·고카야마 · 그날 기분 따라 골라서 바로 길찾기">
+<meta property="og:image" content="images/yamanaka.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap">
+<style>
+:root{--ink:#13233A;--sub:#3E4F63;--muted:#5B6B7D;--line:#DCE3EA;--bg:#F3F5F7;--accent:#B4531A;--sand:#F2B37C;--soft:#EEF2F6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:'Noto Sans KR',sans-serif;color:var(--ink)}
+a{color:var(--ink)}
+.hero{background:var(--ink);color:#fff}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.hero .wrap{padding-top:40px;padding-bottom:28px;display:flex;flex-direction:column;gap:14px}
+.eyebrow{margin:0;font-size:14px;font-weight:700;letter-spacing:.16em;color:var(--sand)}
+h1{margin:0;font-family:'Noto Serif KR',serif;font-weight:900;font-size:44px;line-height:1.2}
+.lead{margin:0;font-size:17px;line-height:1.65;color:#D5DEE8;max-width:720px}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--sand);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;align-self:flex-start}
+.bar{position:sticky;top:0;z-index:5;background:rgba(243,245,247,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .wrap{padding-top:12px;padding-bottom:12px;display:flex;flex-direction:column;gap:8px}
+.row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.row::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;min-height:40px;padding:0 15px;border-radius:999px;border:1px solid #C9D2DC;background:#fff;color:var(--ink);font:500 14px 'Noto Sans KR',sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}
+.chip.toggle[aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
+.count{margin:0;font-size:13px;color:var(--muted)}
+main .wrap{padding-top:22px;padding-bottom:64px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.ph{position:relative;height:190px;background:var(--soft)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.none{height:auto;padding:14px 18px 0;background:none}
+.star{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:999px;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.ph.none .star{position:static;float:right;box-shadow:none;border:1px solid var(--line)}
+.star[aria-pressed="true"]{color:var(--accent)}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex-grow:1}
+.meta{margin:0;font-size:13px;font-weight:700;color:var(--accent)}
+.card h2{margin:0;font-family:'Noto Serif KR',serif;font-size:23px;line-height:1.3}
+.card h2 small{display:block;font-family:'Noto Sans KR',sans-serif;font-size:13px;font-weight:500;color:var(--muted);margin-top:2px}
+.desc{margin:0;font-size:15.5px;line-height:1.6;color:var(--sub)}
+.facts{display:flex;flex-wrap:wrap;gap:6px}
+.fact{font-size:12.5px;padding:4px 9px;border-radius:999px;background:var(--soft);color:var(--ink)}
+.fact.snow{background:#E3F0FA}
+.fact.warn{background:#FCEBDD}
+.note{margin:0;font-size:14px;line-height:1.55;background:var(--soft);border-radius:10px;padding:9px 12px}
+.btns{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:4px}
+.btn{display:inline-flex;align-items:center;min-height:42px;padding:0 14px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:700;border:1px solid var(--ink);color:var(--ink);background:#fff}
+.btn.go{background:var(--ink);color:#fff}
+.credit{margin:0;font-size:11.5px;color:var(--muted)}
+.empty{padding:40px 10px;text-align:center;color:var(--muted)}
+.legend{margin:0 0 18px;font-size:14px;line-height:1.6;color:var(--sub)}
+@media (max-width:600px){h1{font-size:32px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">HOKURIKU · JANUARY 2027</p>
+    <h1>골라 가는 곳 모음</h1>
+    <p class="lead">그날 날씨와 컨디션 보고 골라서 가요. "길찾기"를 누르면 지금 있는 곳에서 바로 구글 지도 내비가 켜져요. 마음에 드는 곳은 ☆로 찜해 두면 이 폰에 저장돼요.</p>
+    <a class="back" href="./">← 날짜별 일정 보기</a>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="row" id="areas" role="group" aria-label="지역"></div>
+    <div class="row" id="kinds" role="group" aria-label="종류"></div>
+    <div class="row">
+      <button class="chip toggle" id="snowOnly" aria-pressed="false">눈·비 와도 OK만</button>
+      <button class="chip toggle" id="picksOnly" aria-pressed="false">☆ 찜한 곳만</button>
+    </div>
+    <p class="count" id="count"></p>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+    <p class="legend">차 시간은 <b>가가 숙소(가타야마즈 근처)</b>와 <b>도야마역</b> 기준 대략이에요. 눈 오는 날은 30% 정도 더 잡아요. 입장료·영업시간은 바뀔 수 있으니 가기 전에 한 번 확인해요.</p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>조건에 맞는 곳이 없어요. 필터를 풀어 보세요.</p>
+  </div>
+</main>
+
+<script>
+const AREAS = ["가나자와·고마쓰","가가 온천","도야마 시내","구로베·우나즈키","쇼가와·고카야마·시라카와고","다카오카·히미"];
+const KINDS = ["볼거리","온천","먹거리","실내","료칸 후보"];
+
+// snow: 눈·비 와도 즐길 만한 곳 / time: 머무는 시간 / kaga, toyama: 차로 대략
+const P = [
+  // 가나자와·고마쓰
+  {n:"겐로쿠엔",j:"兼六園",a:0,k:["볼거리"],img:"kenroku.jpg",cr:"tab2_dawa / Wikimedia Commons, CC BY 2.0",
+   d:"일본 3대 정원. 겨울엔 나뭇가지를 밧줄로 묶어 눈 무게를 받치는 '유키즈리'가 이 계절만의 풍경이에요.",
+   time:"1시간",cost:"입장료 있음 (약 300엔대)",kaga:"50분",toyama:"1시간",snow:true,
+   note:"눈 오는 날이 오히려 그림이에요. 가나자와성 공원과 이어져 있어요.",
+   rv:[["겐로쿠엔 후기","https://blog.naver.com/globetour/224269422264"]]},
+  {n:"오미초 시장",j:"近江町市場",a:0,k:["먹거리"],
+   d:"가나자와의 부엌. 겨울 게, 노도구로, 단새우가 올라간 해산물 덮밥을 시장 안 식당에서 먹어요.",
+   time:"1시간",cost:"덮밥 2,500~4,000엔",kaga:"50분",toyama:"1시간",snow:true,
+   note:"인기 가게는 11시 전부터 줄을 서요. 오후엔 일찍 닫는 가게가 많아서 점심으로 추천."},
+  {n:"히가시차야가이",j:"ひがし茶屋街",a:0,k:["볼거리","먹거리"],
+   d:"옛 찻집 거리. 금박 아이스크림, 금박 공예 가게, 다다미 카페가 이어져요.",
+   time:"1시간",cost:"무료 (카페 별도)",kaga:"55분",toyama:"55분",snow:false,
+   note:"눈 쌓인 기와지붕 골목이 예뻐요. 노면이 미끄러우니 신발 주의."},
+  {n:"나가마치 무사 저택 거리",j:"長町武家屋敷跡",a:0,k:["볼거리"],
+   d:"흙담에 볏짚 거적(코모가케)을 둘러 눈과 추위를 막는 겨울 한정 풍경이 있는 골목이에요.",
+   time:"40분",cost:"무료",kaga:"50분",toyama:"1시간",snow:true,
+   note:"겐로쿠엔·오미초 시장과 가까워서 같이 묶기 좋아요."},
+  {n:"가나자와 21세기 미술관",j:"金沢21世紀美術館",a:0,k:["실내","볼거리"],
+   d:"물 밑에 사람이 서 있는 듯한 '스위밍 풀'로 유명한 현대미술관. 무료 구역만 돌아도 재밌어요.",
+   time:"1~1.5시간",cost:"무료 구역 있음 · 전시는 유료",kaga:"50분",toyama:"1시간",snow:true,
+   note:"월요일 휴관이 기본이에요. 눈 오는 날 플랜 B로 좋아요."},
+  {n:"가나자와 오뎅",j:"金沢おでん",a:0,k:["먹거리"],
+   d:"게 껍데기째 끓인 '가니멘' 같은 겨울 한정 오뎅이 있어요. 가나자와는 오뎅 소비량 일본 최상위권이에요.",
+   time:"1시간",cost:"1인 2,000~3,000엔",kaga:"50분",toyama:"1시간",snow:true,
+   note:"인기 노포는 대기가 길어요. 저녁 일찍 가거나 시장 근처 가게로."},
+  {n:"나타데라",j:"那谷寺",a:0,k:["볼거리"],
+   d:"하얀 바위 절벽에 붙은 본당과 이끼 정원이 눈에 덮이면 수묵화 같아요. 가가에서 가까워 반나절로 딱이에요.",
+   time:"1시간",cost:"입장료 있음",kaga:"20분",toyama:"1시간 20분",snow:true,
+   note:"계단과 바위길이 미끄러워요. 오후 일찍 닫으니 오전 추천."},
+  {n:"일본 자동차 박물관",j:"日本自動車博物館",a:0,k:["실내"],
+   d:"클래식카 500대 가까이 모인 3층 붉은 벽돌 박물관. 차 좋아하면 시간 가는 줄 몰라요.",
+   time:"1.5시간",cost:"입장료 있음",kaga:"15분",toyama:"1시간 20분",snow:true,
+   note:"고마쓰 공항 근처. 마지막 날이나 눈 많이 오는 날 대안."},
+  {n:"하시다테 항 겨울 게",j:"橋立漁港",a:1,k:["먹거리"],
+   d:"가가의 게 항구. 11~3월 대게(가노가니) 철이라 근처 민박·식당에서 게 정식을 먹을 수 있어요.",
+   time:"1~2시간",cost:"게 코스 1만 엔~ (크기 따라 큰 차이)",kaga:"15분",toyama:"1시간 30분",snow:true,
+   note:"게 코스는 예약 필수인 곳이 많아요. 가격 꼭 미리 확인."},
+
+  // 가가 온천
+  {n:"야마시로 온천 고소유",j:"山代温泉 古総湯",a:1,k:["온천"],img:"yamashiro.jpg",cr:"掬茶 / Wikimedia Commons, CC BY-SA 4.0",
+   d:"메이지 시대 목욕탕을 그대로 재현한 공동탕. 구타니야키 타일과 스테인드글라스가 예뻐요.",
+   time:"1시간",cost:"약 500엔대",kaga:"15분",toyama:"1시간 30분",snow:true,
+   note:"샴푸·비누를 못 써요. 씻는 건 바로 옆 '소유(総湯)'에서. 수건 챙기기.",
+   rv:[["이시카와현 블로그","https://m.blog.naver.com/ishikawa_official/223991142872"],["가가온천 후기","https://blog.naver.com/oryuminsun/224388605431"]]},
+  {n:"야마나카 온천 · 가쿠센케이",j:"鶴仙渓",a:1,k:["온천","볼거리"],img:"yamanaka.jpg",cr:"藤谷良秀 / Wikimedia Commons, CC BY-SA 4.0",
+   d:"바쇼가 칭송한 협곡 온천 마을. 계곡 산책로와 아야토리 다리를 걷고 공동탕 '기쿠노유'에서 몸을 녹여요.",
+   time:"2~3시간",cost:"산책 무료 · 기쿠노유 약 500엔",kaga:"25분",toyama:"1시간 40분",snow:true,
+   note:"눈 많은 날은 산책로 일부가 닫혀요. 유게가도 거리 카페에서 쉬기 좋아요.",
+   rv:[["계곡 뷰 료칸 후기","https://blog.naver.com/rudtin/224312018378"],["3박 여행 후기","https://blog.naver.com/irish17/224379809526"]]},
+  {n:"가타야마즈 온천 · 시바야마가타",j:"片山津温泉 総湯",a:1,k:["온천","볼거리"],img:"katayamazu.jpg",cr:"Kakidai / Wikimedia Commons, CC BY-SA 4.0",
+   d:"호숫가 유리 건물 공동탕. 탕에 앉아 호수를 볼 수 있고, 맑은 날엔 하쿠산 설산이 보여요.",
+   time:"1시간",cost:"약 500엔",kaga:"5분",toyama:"1시간 30분",snow:true,
+   note:"숙소에서 가장 가까워요. 저녁 노을 시간에 맞춰 가면 좋아요.",
+   rv:[["가가온천 후기","https://blog.naver.com/oryuminsun/224388605431"]]},
+  {n:"아와즈 온천",j:"粟津温泉",a:1,k:["온천"],img:"awazu.jpg",cr:"Namazu-tron / Wikimedia Commons, CC BY-SA 3.0",
+   d:"718년 창업, 1300년 이어온 료칸 '호시'가 있는 조용한 온천 마을. 당일 입욕 가능한 공동탕도 있어요.",
+   time:"1시간",cost:"공동탕 약 500엔",kaga:"20분",toyama:"1시간 20분",snow:true,
+   note:"고마쓰 공항에서 25분이라 마지막 날 들르기도 좋아요.",
+   rv:[["호시 료칸 후기","https://blog.naver.com/kimmovie21/224116802575"]]},
+  {n:"유노쿠니노모리",j:"ゆのくにの森",a:1,k:["실내","볼거리"],
+   d:"옛 민가를 옮겨 온 전통 공예 마을. 금박 붙이기, 구타니야키 그림 그리기 같은 체험을 할 수 있어요.",
+   time:"1.5~2시간",cost:"입장료 + 체험비",kaga:"20분",toyama:"1시간 20분",snow:true,
+   note:"체험은 실내라 눈 오는 날 좋아요. 기념품 만들기에 딱."},
+
+  // 도야마 시내
+  {n:"간스이 공원 · 스타벅스",j:"富岩運河環水公園",a:2,k:["볼거리"],img:"kansui.jpg",cr:"Aspere / Wikimedia Commons, CC0",
+   d:"'세계에서 가장 아름다운 스타벅스'로 유명한 운하 공원. 겨울밤엔 물가 일루미네이션이 켜져요.",
+   time:"1시간",cost:"무료",kaga:"1시간 30분",toyama:"걸어서 10분",snow:false,
+   note:"해 진 뒤가 예뻐요. 공영 주차장 입구가 좁아요.",
+   rv:[["스타벅스 후기","https://blog.naver.com/citizenlf/224296031556"],["공원 후기","https://blog.naver.com/lily5233/224462861268"]]},
+  {n:"도야마 유리 미술관 (키라리)",j:"富山市ガラス美術館",a:2,k:["실내","볼거리"],
+   d:"구마 겐고가 설계한 나무 결 건물 안의 유리 미술관. 6층 유리 정원이 인기예요.",
+   time:"1시간",cost:"상설전 유료 · 건물 구경은 무료",kaga:"1시간 30분",toyama:"5분",snow:true,
+   note:"같은 건물에 도서관이 있어서 건물만 보러 와도 좋아요."},
+  {n:"도야마현 미술관",j:"富山県美術館",a:2,k:["실내","볼거리"],
+   d:"간스이 공원 옆 미술관. 옥상 '오노마토페 정원'에서 다테야마 연봉이 보여요.",
+   time:"1시간",cost:"전시 따라 다름",kaga:"1시간 30분",toyama:"5분",snow:true,
+   note:"간스이 공원과 한 번에 묶어요. 옥상은 눈 오면 닫을 수 있어요."},
+  {n:"도야마 블랙 라멘",j:"富山ブラックラーメン",a:2,k:["먹거리"],
+   d:"간장을 진하게 졸인 새까만 국물 라멘. 짜기로 유명해서 밥이랑 같이 먹어요.",
+   time:"40분",cost:"1,000엔 안팎",kaga:"1시간 30분",toyama:"5분",snow:true,
+   note:"원조집 '니시초 다이키'가 유명해요. 호불호가 갈리니 한 그릇 나눠 먹어 보기."},
+  {n:"흰새우(시로에비) 덮밥",j:"白えび",a:2,k:["먹거리"],
+   d:"도야마만에서만 잡히는 투명한 흰새우. 달고 부드러워서 '도야마만의 보석'이라 불려요.",
+   time:"40분",cost:"2,000~3,000엔",kaga:"1시간 30분",toyama:"역 안",snow:true,
+   note:"도야마역 안 식당가에서 바로 먹을 수 있어요."},
+
+  // 구로베·우나즈키
+  {n:"구로베 협곡 겨울 투어",j:"宇奈月駅",a:3,k:["볼거리"],img:"kurobe.jpg",cr:"掬茶 / Wikimedia Commons, CC BY-SA 4.0",
+   d:"겨울엔 쉬는 토롯코 열차를 주말에만 특별 운행해요. 기관차 차고 견학 + 설경 속 토롯코 왕복.",
+   time:"1.5시간",cost:"성인 4,000엔",kaga:"2시간 15분",toyama:"1시간",snow:false,
+   note:"토·일만 운행, 각 회 5일 전 18:00 예약 마감. 객차 난방이 없어요.",
+   rv:[["우나즈키 겨울 후기","https://blog.naver.com/xylon/224165905204"],["협곡열차 후기","https://blog.naver.com/sweetredbeanstudio/224448167867"],["투어 안내","https://www.tetsudo.com/event/61971/"]]},
+  {n:"우나즈키 온천",j:"宇奈月温泉",a:3,k:["온천"],img:"unazuki.jpg",cr:"Fuseoyama / Wikimedia Commons, CC BY-SA 3.0 (여름 사진)",
+   d:"손꼽히게 투명한 온천수. 역 앞 족욕, 당일 입욕 시설, 노천탕 료칸이 모여 있어요.",
+   time:"1~2시간",cost:"당일 입욕 1,000엔 안팎",kaga:"2시간 15분",toyama:"1시간",snow:true,
+   note:"구로베 투어 날 같이 묶어요. 1박 하면 다음 날 아침 투어가 편해요.",
+   rv:[["1박 2일 후기","https://blog.naver.com/nagise/224255831111"]]},
+
+  // 쇼가와·고카야마·시라카와고
+  {n:"쇼가와 협곡 유람선",j:"庄川峡遊覧船",a:4,k:["볼거리"],
+   d:"에메랄드빛 댐 호수를 따라 설경 협곡을 30분 달리는 배. 오마키 온천에 안 묵어도 왕복 유람만 탈 수 있어요.",
+   time:"1~1.5시간",cost:"유람 요금 별도",kaga:"1시간 20분",toyama:"50분",snow:true,
+   note:"선실은 실내라 눈 와도 괜찮아요. 겨울엔 배 편수가 적으니 시간 확인."},
+  {n:"고카야마 아이노쿠라·스가누마",j:"相倉合掌造り集落",a:4,k:["볼거리"],img:"goka.jpg",cr:"そらみみ / Wikimedia Commons, CC BY-SA 4.0",
+   d:"시라카와고와 함께 등재된 세계유산인데 훨씬 한적해요. 2m 넘게 쌓인 눈 속 초가지붕이 그림 같아요.",
+   time:"1~2시간",cost:"마을 주차비 정도",kaga:"1시간 40분",toyama:"1시간 10분",snow:false,
+   note:"아이노쿠라 위쪽 전망 포인트에서 마을 전체가 보여요. 점심은 고카야마 두부.",
+   rv:[["겨울 아이노쿠라 후기","https://m.blog.naver.com/bonakorea81/224423827467"],["마을 후기","https://blog.naver.com/twinkleofapril/224263017592"],["공식 관광정보","https://gokayama-info.jp/"]]},
+  {n:"시라카와고",j:"白川郷",a:4,k:["볼거리"],img:"shira.jpg",cr:"tsuda / Wikimedia Commons, CC BY-SA 2.0",
+   d:"눈 덮인 갓쇼즈쿠리 마을. 1월 라이트업 밤은 1년에 4번뿐이에요(2027년 1/11·17·24·31).",
+   time:"2~3시간",cost:"주차비 있음",kaga:"1시간 50분",toyama:"1시간 20분",snow:false,
+   note:"라이트업 날 밤은 완전 예약제. 그날 낮은 주차장 입장이 15:00에 마감돼요. 붐비는 게 싫으면 고카야마로.",
+   rv:[["2026 1박 후기","https://blog.naver.com/xxjou/224346483372"],["예약 방법 후기","https://m.blog.naver.com/nomad_flo/224451689049"],["공식 사이트","https://shirakawa-go.gr.jp/"]]},
+
+  // 다카오카·히미
+  {n:"아마하라시 해안",j:"雨晴海岸",a:5,k:["볼거리"],img:"amaha.jpg",cr:"くろふね / Wikimedia Commons, CC BY 4.0",
+   d:"바다 위 바위섬 너머로 3,000m급 다테야마 연봉이 떠 있는 절경. 공기가 맑은 겨울이 오히려 잘 보여요.",
+   time:"30분~1시간",cost:"무료",kaga:"1시간 30분",toyama:"50분",snow:false,
+   note:"맑은 날만 의미 있어요. 아침에 하늘 보고 결정. 옆 휴게소에 전망대가 있어요.",
+   rv:[["설산 뷰 후기","https://blog.naver.com/piyar13/224283071370"],["해안 후기","https://blog.naver.com/sallesama/224300839962"]]},
+  {n:"다카오카 대불",j:"高岡大仏",a:5,k:["볼거리"],img:"daibutsu.jpg",cr:"Zairon / Wikimedia Commons, CC BY-SA 4.0",
+   d:"일본 3대 대불로 꼽히는 청동 대불. 오후 4시쯤 조명이 켜지는데 눈 오는 저녁이 특히 좋아요.",
+   time:"20분",cost:"무료",kaga:"1시간 15분",toyama:"35분",snow:true,
+   note:"주변 상점가는 일찍 닫아요.",
+   rv:[["대불 후기","https://blog.naver.com/hayo322/223445699540"]]},
+  {n:"즈이류지",j:"瑞龍寺",a:5,k:["볼거리"],
+   d:"국보로 지정된 선종 사찰. 회랑으로 둘러싸인 넓은 마당에 눈이 쌓이면 고요함 그 자체예요.",
+   time:"40분",cost:"입장료 있음",kaga:"1시간 15분",toyama:"35분",snow:true,
+   note:"건물 대부분을 회랑으로 돌 수 있어서 눈 와도 괜찮아요. 대불과 같이 묶기."},
+  {n:"히미 겨울 방어",j:"ひみ番屋街",a:5,k:["먹거리"],img:"himi.jpg",cr:"Jura Tone / Wikimedia Commons, CC BY 2.0",
+   d:"1월이 제철인 '히미 간부리'. 회, 방어 샤브샤브, 덮밥으로 먹어요. 어항 옆 시장 '히미 반야가이'에 식당이 모여 있어요.",
+   time:"1~1.5시간",cost:"2,500~5,000엔",kaga:"1시간 35분",toyama:"55분",snow:true,
+   note:"반야가이엔 무료 족욕과 당일 온천 시설도 있어요. 아마하라시와 15분 거리.",
+   rv:[["히미 방어 소개","https://m.blog.naver.com/toyamazing/221213887081"],["히미 시장 후기","https://blog.naver.com/inchan0920/223361480985"]]},
+
+  // 료칸 후보
+  {n:"오마키 온천 관광료칸",j:"大牧温泉観光旅館",a:4,k:["료칸 후보","온천"],img:"omaki.jpg",cr:"inoue1024jpn / Wikimedia Commons, CC BY 4.0",
+   d:"배로만 갈 수 있는 협곡 절벽 위 료칸 한 채. \"눈 오는 겨울에 가라\"는 후기가 많아요.",
+   time:"1박",cost:"1인 22,000엔~ (1박 2식)",kaga:"1시간 20분 + 배 30분",toyama:"50분 + 배 30분",snow:true,
+   note:"겨울 배는 고마키 출발 09:00·11:30·15:20. 카드 불가, 현금 준비. 카시키리(전세탕)는 없어요.",
+   rv:[["오마키 료칸 후기","https://blog.naver.com/paludier/223771484058"],["배 타고 간 후기","https://blog.naver.com/sogood16/223786615323"],["숙소 정보","https://www.japanican.com/ko-kr/hotel/japan/takaoka/omaki-spa-kanko-ryokan"]]},
+  {n:"산류테이 (우나즈키)",j:"宇奈月温泉 サン柳亭",a:3,k:["료칸 후보","온천"],
+   d:"우나즈키의 노천탕 료칸. 별채 카시키리 노천탕을 4~5명이 함께 쓸 수 있어요.",
+   time:"1박",cost:"1인 약 23,000엔 (1박 2식)",kaga:"2시간 15분",toyama:"1시간",snow:true,
+   note:"구로베 투어 전날 묵으면 아침이 여유로워요."},
+  {n:"유메쓰즈리 (쇼가와)",j:"庄川温泉 ゆめつづり",a:4,k:["료칸 후보","온천"],
+   d:"쇼가와 협곡 입구의 료칸. 고마키 선착장·고카야마와 가까워요.",
+   time:"1박",cost:"요금은 날짜별 확인",kaga:"1시간 15분",toyama:"45분",snow:true,
+   note:"오마키가 만실이면 대안. 1/24 고카야마 가는 길이 짧아져요."},
+  {n:"다타미 (야마시로)",j:"山代温泉 多々見",a:1,k:["료칸 후보","온천"],
+   d:"야마시로 온천의 작은 료칸. 카시키리 노천탕이 있어서 셋이 조용히 쓰기 좋아요.",
+   time:"1박",cost:"1인 16,500엔~",kaga:"15분",toyama:"1시간 30분",snow:true,
+   note:"B그룹(3명) 1/25 하루 료칸으로 바꾸고 싶을 때 후보. 고소유까지 걸어갈 수 있어요."},
+  {n:"다와라야 (야마나카)",j:"山中温泉 たわらや",a:1,k:["료칸 후보","온천"],
+   d:"가쿠센케이 계곡 옆 료칸. 큰 대욕장을 통째로 빌려주는 전세탕이 있어 다섯이 함께 들어갈 수 있어요.",
+   time:"1박",cost:"요금은 날짜별 확인",kaga:"25분",toyama:"1시간 40분",snow:true,
+   note:"계곡 뷰 객실 후기가 좋아요.",
+   rv:[["계곡 뷰 료칸 후기","https://blog.naver.com/rudtin/224312018378"]]}
+];
+
+const $ = s => document.querySelector(s);
+let area = -1, kind = "", snowOnly = false, picksOnly = false;
+let picks = new Set();
+try { picks = new Set(JSON.parse(localStorage.getItem("hokuriku-picks") || "[]")); } catch(e) {}
+function savePicks(){ try { localStorage.setItem("hokuriku-picks", JSON.stringify([...picks])); } catch(e) {} }
+
+function chip(label, pressed, onClick){
+  const b = document.createElement("button");
+  b.className = "chip"; b.type = "button"; b.textContent = label;
+  b.setAttribute("aria-pressed", pressed ? "true" : "false");
+  b.addEventListener("click", onClick);
+  return b;
+}
+function renderChips(){
+  const A = $("#areas"); A.innerHTML = "";
+  A.append(chip("전체 지역", area === -1, () => { area = -1; update(); }));
+  AREAS.forEach((n, i) => A.append(chip(n, area === i, () => { area = i; update(); })));
+  const K = $("#kinds"); K.innerHTML = "";
+  K.append(chip("전체 종류", kind === "", () => { kind = ""; update(); }));
+  KINDS.forEach(n => K.append(chip(n, kind === n, () => { kind = n; update(); })));
+  $("#snowOnly").setAttribute("aria-pressed", snowOnly);
+  $("#picksOnly").setAttribute("aria-pressed", picksOnly);
+}
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const enc = encodeURIComponent;
+
+function card(p){
+  const on = picks.has(p.j);
+  const star = `<button class="star" type="button" aria-pressed="${on}" aria-label="${esc(p.n)} 찜하기" data-id="${esc(p.j)}">${on ? "★" : "☆"}</button>`;
+  const ph = p.img
+    ? `<div class="ph"><img loading="lazy" src="images/${p.img}" alt="${esc(p.n)}">${star}</div>`
+    : `<div class="ph none">${star}</div>`;
+  const facts = [
+    `<span class="fact">머무는 시간 ${esc(p.time)}</span>`,
+    `<span class="fact">${esc(p.cost)}</span>`,
+    `<span class="fact">가가에서 ${esc(p.kaga)}</span>`,
+    `<span class="fact">도야마에서 ${esc(p.toyama)}</span>`,
+    p.snow ? `<span class="fact snow">눈·비 와도 OK</span>` : `<span class="fact warn">맑은 날 추천</span>`
+  ].join("");
+  const rv = (p.rv || []).map(([t, u]) => `<a class="btn" href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`).join("");
+  return `<article class="card">${ph}
+    <div class="body">
+      <p class="meta">${AREAS[p.a]} · ${p.k.join(" · ")}</p>
+      <h2>${esc(p.n)}<small>${esc(p.j)}</small></h2>
+      <p class="desc">${esc(p.d)}</p>
+      <div class="facts">${facts}</div>
+      <p class="note">${esc(p.note)}</p>
+      <div class="btns">
+        <a class="btn go" href="https://www.google.com/maps/dir/?api=1&destination=${enc(p.j)}&travelmode=driving" target="_blank" rel="noopener">지금 여기서 길찾기</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${enc(p.j)}" target="_blank" rel="noopener">지도</a>
+        ${rv}
+        <a class="btn" href="https://search.naver.com/search.naver?where=blog&query=${enc(p.n + " 후기")}" target="_blank" rel="noopener">후기 더 찾기</a>
+      </div>
+      ${p.cr ? `<p class="credit">사진: ${esc(p.cr)}</p>` : ""}
+    </div></article>`;
+}
+
+function update(){
+  renderChips();
+  const list = P.filter(p =>
+    (area === -1 || p.a === area) &&
+    (!kind || p.k.includes(kind)) &&
+    (!snowOnly || p.snow) &&
+    (!picksOnly || picks.has(p.j)));
+  $("#grid").innerHTML = list.map(card).join("");
+  $("#empty").hidden = list.length > 0;
+  $("#count").textContent = `${list.length}곳` + (picks.size ? ` · 찜 ${picks.size}곳` : "");
+}
+
+$("#snowOnly").addEventListener("click", () => { snowOnly = !snowOnly; update(); });
+$("#picksOnly").addEventListener("click", () => { picksOnly = !picksOnly; update(); });
+$("#grid").addEventListener("click", e => {
+  const b = e.target.closest(".star"); if (!b) return;
+  const id = b.dataset.id;
+  picks.has(id) ? picks.delete(id) : picks.add(id);
+  savePicks(); update();
+});
+update();
+</script>
+</body>
+</html>
