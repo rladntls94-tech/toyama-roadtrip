@@ -17,7 +17,7 @@
 body{margin:0;background:#F3F5F7}
 html{scroll-behavior:smooth}
 img{max-width:100%}
-@media (max-width:600px){h1{font-size:36px !important}section h2{font-size:30px !important}}
+@media (max-width:600px){.rt-desc{display:none}h1{font-size:36px !important}section h2{font-size:30px !important}}
 a{color:#13233A}a:hover{color:#B4531A}
 </style>
 
@@ -33,7 +33,7 @@ a{color:#13233A}a:hover{color:#B4531A}
         <span style="font-size: 17px; font-weight: 500; padding: 8px 16px; border: 1px solid #5C6F88; border-radius: 999px">고마쓰 공항 IN/OUT</span>
         <span style="font-size: 17px; font-weight: 500; padding: 8px 16px; border: 1px solid #5C6F88; border-radius: 999px">1/22(금) – 1/27(수)</span>
         <span style="font-size: 17px; font-weight: 500; padding: 8px 16px; border: 1px solid #5C6F88; border-radius: 999px">1/22–25 5명 · 1/25–27 3명</span>
-        <span style="font-size: 17px; font-weight: 500; padding: 8px 16px; border: 1px solid #5C6F88; border-radius: 999px">렌터카 1대</span>
+        <span style="font-size: 17px; font-weight: 500; padding: 8px 16px; border: 1px solid #5C6F88; border-radius: 999px">렌터카 2대 (1/25 교체)</span>
         <span style="font-size: 17px; font-weight: 500; padding: 8px 16px; border: 1px solid #5C6F88; border-radius: 999px">료칸 1박 + 에어비앤비</span>
       </div>
       <nav aria-label="바로가기" style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px">
@@ -53,147 +53,147 @@ a{color:#13233A}a:hover{color:#B4531A}
       <header style="display: flex; flex-direction: column; gap: 10px">
         <p style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.16em; color: #B4531A">ITINERARY</p>
         <h2 style="margin: 0; font-family: 'Noto Serif KR', serif; font-weight: 900; font-size: 44px; line-height: 1.2">날짜별 일정</h2>
-        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4F63">대한항공 고마쓰 노선(인천 07:30 → 고마쓰 09:15 / 고마쓰 10:15 → 인천 12:10, 2026년 운항표) 기준이에요. 겨울 시간표는 예약할 때 다시 확인해요. 이동 시간은 맑은 날 기준이라 눈 오면 1.5배로 잡아요.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4F63">대한항공 고마쓰 노선(KE2189 인천 07:25 → 고마쓰 09:15 / KE2190 고마쓰 10:25 → 인천 12:25) 기준이에요. 이동 시간은 맑은 날 기준이라 눈 오면 1.5배로 잡아요. 확정된 건 1/22 료칸과 렌터카뿐이고, 나머지 숙소는 후보예요.</p>
       </header>
 
       <figure style="margin: 0; background: #FFFFFF; border: 1px solid #DCE3EA; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
-        <svg role="img" aria-label="고마쓰·가나자와·도야마·우나즈키·고카야마·시라카와고·가가를 잇는 날짜별 동선 약도" viewBox="0 0 1000 738" style="width: 100%; height: auto; display: block; border-radius: 10px; background: #EEF1EA">
-          <polygon points="0,0 362,0 355,90 348,180 304,288 239,378 181,468 101,558 36,648 7,738 0,738" fill="#D6E4F0"></polygon>
+        <div role="group" aria-label="날짜별 경로 켜고 끄기" style="display: flex; flex-wrap: wrap; gap: 8px">
+          <button type="button" id="route-all" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #13233A; background: #13233A; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer">전체 끄기</button>
+          <button type="button" data-route-btn="1" aria-pressed="true" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #1F5FA8; background: #FFFFFF; color: #13233A; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer"><span data-swatch style="width: 22px; height: 6px; border-radius: 3px; background: #1F5FA8"></span>DAY 1 · 1/22 <span class="rt-desc">고마쓰→시라카와고→오쿠히다</span></button>
+          <button type="button" data-route-btn="2" aria-pressed="true" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #C2410C; background: #FFFFFF; color: #13233A; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer"><span data-swatch style="width: 22px; height: 6px; border-radius: 3px; background: #C2410C"></span>DAY 2 · 1/23 <span class="rt-desc">신호다카 로프웨이→히라유노모리→도야마</span></button>
+          <button type="button" data-route-btn="3" aria-pressed="true" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #15803D; background: #FFFFFF; color: #13233A; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer"><span data-swatch style="width: 22px; height: 6px; border-radius: 3px; background: #15803D"></span>DAY 3 · 1/24 <span class="rt-desc">우나즈키(구로베 협곡)→가가</span></button>
+          <button type="button" data-route-btn="4" aria-pressed="true" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #7C3AED; background: #FFFFFF; color: #13233A; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer"><span data-swatch style="width: 22px; height: 6px; border-radius: 3px; background: #7C3AED"></span>DAY 4 · 1/25 <span class="rt-desc">공항(차 교체)→히미·아마하라시·다카오카</span></button>
+          <button type="button" data-route-btn="5" aria-pressed="true" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #B91C1C; background: #FFFFFF; color: #13233A; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer"><span data-swatch style="width: 22px; height: 6px; border-radius: 3px; background: #B91C1C"></span>DAY 5 · 1/26 <span class="rt-desc">가가 온천 데이</span></button>
+          <button type="button" data-route-btn="6" aria-pressed="true" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 2px solid #475569; background: #FFFFFF; color: #13233A; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer"><span data-swatch style="width: 22px; height: 6px; border-radius: 3px; background: #475569"></span>DAY 6 · 1/27 <span class="rt-desc">숙소→공항</span></button>
+        </div>
+        <svg role="img" aria-label="고마쓰·시라카와고·오쿠히다·도야마·우나즈키·히미·가가를 잇는 날짜별 동선 약도" viewBox="0 0 1000 840" style="width: 100%; height: auto; display: block; border-radius: 10px; background: #EEF1EA">
+          <polygon points="0,0 362,0 355,90 348,180 304,288 239,378 181,468 101,558 36,648 7,738 0,840" fill="#D6E4F0"></polygon>
           <polygon points="507,0 514,63 522,135 551,180 630,225 703,216 775,180 826,144 884,108 942,63 1000,0" fill="#D6E4F0"></polygon>
           <text x="150" y="250" font-size="22" fill="#5B7894" font-family="Noto Sans KR, sans-serif">동해</text>
           <text x="720" y="90" font-size="22" fill="#5B7894" font-family="Noto Sans KR, sans-serif">도야마만</text>
           <text x="380" y="70" font-size="20" fill="#7C8B6E" font-family="Noto Sans KR, sans-serif">노토반도</text>
-          <text x="800" y="560" font-size="20" fill="#7C8B6E" font-family="Noto Sans KR, sans-serif">북알프스 (겨울 폐쇄)</text>
+          <text x="790" y="470" font-size="20" fill="#7C8B6E" font-family="Noto Sans KR, sans-serif">북알프스</text>
 
-          <polyline points="92,563 272,404 277,412 280,403 675,280" fill="none" stroke="#1F5FA8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline>
-          <polyline points="676,287 944,185 700,300 501,404 484,442" fill="none" stroke="#C2410C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline>
-          <polyline points="484,442 474,533 435,560 454,686" fill="none" stroke="#15803D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline>
-          <polyline points="454,686 445,560 432,365 300,400 81,618" fill="none" stroke="#15803D" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round" stroke-linejoin="round"></polyline>
-          <polyline points="81,618 92,563 300,400 514,147 545,173 534,244" fill="none" stroke="#7C3AED" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline>
-          <polyline points="534,244 320,410 81,618" fill="none" stroke="#7C3AED" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round" stroke-linejoin="round"></polyline>
-          <polyline points="81,618 69,694 59,663 81,618" fill="none" stroke="#B91C1C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline>
+          <g data-route="1"><polyline points="92,563 300,400 449,360 474,533 454,686 536,758 705,791 820,782 921,748 904,702" fill="none" stroke="#1F5FA8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline></g>
+          <g data-route="2"><polyline points="904,702 937,660 921,748" fill="none" stroke="#C2410C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline><polyline points="921,748 904,702 820,662 742,618 703,423 675,283" fill="none" stroke="#C2410C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline></g>
+          <g data-route="3"><polyline points="675,283 944,185" fill="none" stroke="#15803D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline><polyline points="944,185 675,283 449,360 277,408 92,563 81,618" fill="none" stroke="#15803D" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round" stroke-linejoin="round"></polyline></g>
+          <g data-route="4"><polyline points="81,618 92,563 300,400 514,147 545,173 534,244" fill="none" stroke="#7C3AED" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline><polyline points="534,244 320,410 81,618" fill="none" stroke="#7C3AED" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round" stroke-linejoin="round"></polyline></g>
+          <g data-route="5"><polyline points="81,618 69,694 59,663 81,618" fill="none" stroke="#B91C1C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline></g>
+          <g data-route="6"><polyline points="81,618 92,563" fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline></g>
 
           <circle cx="92" cy="563" r="11" fill="#13233A" stroke="#FFFFFF" stroke-width="3"></circle>
-          <text x="110" y="556" font-size="21" font-weight="700" fill="#13233A" font-family="Noto Sans KR, sans-serif">고마쓰 공항</text>
+          <text x="110" y="556" font-size="21" font-weight="700" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">고마쓰 공항</text>
           <circle cx="81" cy="618" r="9" fill="#FFFFFF" stroke="#13233A" stroke-width="4"></circle>
-          <text x="100" y="625" font-size="19" fill="#13233A" font-family="Noto Sans KR, sans-serif">가가 숙소 (가타야마즈)</text>
+          <text x="100" y="625" font-size="19" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">가가 숙소 (가타야마즈)</text>
           <circle cx="59" cy="663" r="7" fill="#B91C1C"></circle>
-          <text x="100" y="668" font-size="17" fill="#13233A" font-family="Noto Sans KR, sans-serif">야마시로</text>
+          <text x="100" y="668" font-size="17" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">야마시로</text>
           <circle cx="69" cy="694" r="7" fill="#B91C1C"></circle>
-          <text x="100" y="706" font-size="17" fill="#13233A" font-family="Noto Sans KR, sans-serif">야마나카</text>
-          <circle cx="277" cy="408" r="9" fill="#1F5FA8"></circle>
-          <text x="196" y="440" font-size="19" fill="#13233A" font-family="Noto Sans KR, sans-serif">가나자와</text>
-          <circle cx="675" cy="283" r="9" fill="#1F5FA8"></circle>
-          <text x="690" y="306" font-size="19" fill="#13233A" font-family="Noto Sans KR, sans-serif">도야마 (간스이 공원)</text>
-          <circle cx="944" cy="185" r="9" fill="#C2410C"></circle>
-          <text x="850" y="220" font-size="19" fill="#13233A" font-family="Noto Sans KR, sans-serif">우나즈키</text>
-          <circle cx="501" cy="404" r="8" fill="#C2410C"></circle>
-          <text x="516" y="400" font-size="17" fill="#13233A" font-family="Noto Sans KR, sans-serif">고마키 선착장</text>
-          <circle cx="484" cy="442" r="10" fill="#FFFFFF" stroke="#C2410C" stroke-width="4"></circle>
-          <text x="502" y="450" font-size="19" font-weight="700" fill="#13233A" font-family="Noto Sans KR, sans-serif">오마키 온천 (료칸)</text>
-          <circle cx="474" cy="533" r="8" fill="#15803D"></circle>
-          <text x="490" y="538" font-size="17" fill="#13233A" font-family="Noto Sans KR, sans-serif">아이노쿠라</text>
-          <circle cx="435" cy="560" r="7" fill="#15803D"></circle>
-          <text x="330" y="580" font-size="17" fill="#13233A" font-family="Noto Sans KR, sans-serif">스가누마</text>
-          <circle cx="454" cy="686" r="9" fill="#15803D"></circle>
-          <text x="472" y="692" font-size="19" fill="#13233A" font-family="Noto Sans KR, sans-serif">시라카와고</text>
+          <text x="100" y="706" font-size="17" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">야마나카</text>
+          <circle cx="277" cy="408" r="6" fill="#94A3B8"></circle>
+          <text x="196" y="440" font-size="17" fill="#64748B" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">가나자와</text>
+          <circle cx="454" cy="686" r="9" fill="#1F5FA8"></circle>
+          <text x="436" y="692" font-size="19" text-anchor="end" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">시라카와고</text>
+          <circle cx="705" cy="791" r="8" fill="#1F5FA8"></circle>
+          <text x="705" y="824" font-size="17" text-anchor="middle" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">다카야마 (선택)</text>
+          <circle cx="904" cy="702" r="11" fill="#FFFFFF" stroke="#1F5FA8" stroke-width="4"></circle>
+          <text x="886" y="707" font-size="19" font-weight="700" text-anchor="end" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">신히라유 · 야마보우시 ✅</text>
+          <circle cx="937" cy="660" r="8" fill="#C2410C"></circle>
+          <text x="958" y="636" font-size="17" text-anchor="end" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">신호다카 로프웨이</text>
+          <circle cx="921" cy="748" r="8" fill="#C2410C"></circle>
+          <text x="905" y="768" font-size="17" text-anchor="end" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">히라유노모리</text>
+          <circle cx="675" cy="283" r="9" fill="#C2410C"></circle>
+          <text x="690" y="306" font-size="19" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">도야마 (간스이 공원)</text>
+          <circle cx="944" cy="185" r="9" fill="#15803D"></circle>
+          <text x="850" y="220" font-size="19" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">우나즈키</text>
           <circle cx="514" cy="147" r="8" fill="#7C3AED"></circle>
-          <text x="420" y="138" font-size="17" fill="#13233A" font-family="Noto Sans KR, sans-serif">히미</text>
+          <text x="420" y="138" font-size="17" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">히미</text>
           <circle cx="545" cy="173" r="7" fill="#7C3AED"></circle>
-          <text x="560" y="178" font-size="17" fill="#13233A" font-family="Noto Sans KR, sans-serif">아마하라시</text>
+          <text x="560" y="178" font-size="17" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">아마하라시</text>
           <circle cx="534" cy="244" r="8" fill="#7C3AED"></circle>
-          <text x="550" y="252" font-size="17" fill="#13233A" font-family="Noto Sans KR, sans-serif">다카오카 대불</text>
+          <text x="550" y="252" font-size="17" fill="#13233A" paint-order="stroke" stroke="#EEF1EA" stroke-width="4" font-family="Noto Sans KR, sans-serif">다카오카 대불</text>
         </svg>
-        <div style="display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 15px; font-weight: 700">
-          <span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 24px; height: 6px; border-radius: 3px; background: #1F5FA8"></span>DAY 1 고마쓰→가나자와→도야마</span>
-          <span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 24px; height: 6px; border-radius: 3px; background: #C2410C"></span>DAY 2 우나즈키→오마키</span>
-          <span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 24px; height: 6px; border-radius: 3px; background: #15803D"></span>DAY 3 고카야마→시라카와고→가가</span>
-          <span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 24px; height: 6px; border-radius: 3px; background: #7C3AED"></span>DAY 4 히미·아마하라시·다카오카</span>
-          <span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 24px; height: 6px; border-radius: 3px; background: #B91C1C"></span>DAY 5 가가 온천</span>
-        </div>
-        <figcaption style="font-size: 13px; line-height: 1.5; color: #5B6B7D">위치 관계를 보여주는 약도예요(점선은 돌아오는 길, DAY 6은 숙소→공항 15분). 실제 길은 날짜 카드의 "구글 지도 길찾기" 버튼으로 봐요.</figcaption>
+        <figcaption style="font-size: 13px; line-height: 1.5; color: #5B6B7D">버튼을 누르면 그날 경로를 켜고 끌 수 있어요. 위치 관계만 보여주는 약도예요(점선은 돌아오는 길). 실제 길은 날짜 카드의 "구글 지도 길찾기" 버튼으로 봐요.</figcaption>
       </figure>
 
-      <article style="background: #FFFFFF; border: 1px solid #DCE3EA; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+      <article id="day1" style="background: #FFFFFF; border: 1px solid #DCE3EA; border-left: 6px solid #1F5FA8; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
         <div style="display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center">
           <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 26px">1/22(금) · DAY 1</h3>
           <span style="font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: #13233A; color: #FFFFFF">5명</span>
         </div>
-        <p style="margin: 0; font-size: 16px; font-weight: 700; color: #3E4F63">고마쓰 공항 → 가나자와 → 도야마</p>
-        <a href="https://www.google.com/maps/dir/?api=1&amp;origin=小松空港&amp;destination=富岩運河環水公園&amp;waypoints=近江町市場%7C兼六園%7Cひがし茶屋街&amp;travelmode=driving" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid #1F5FA8; color: #1F5FA8; text-decoration: none; font-size: 15px; font-weight: 700">구글 지도 길찾기<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+        <p style="margin: 0; font-size: 16px; font-weight: 700; color: #3E4F63">고마쓰 공항 → 시라카와고 → 다카야마(선택) → 오쿠히다 신히라유</p>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;origin=小松空港&amp;destination=郷夢の宿%20山ぼうし&amp;waypoints=白川郷%7C高山%20古い町並&amp;travelmode=driving" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid #1F5FA8; color: #1F5FA8; text-decoration: none; font-size: 15px; font-weight: 700">구글 지도 길찾기<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
         <div style="display: flex; flex-direction: column; gap: 8px">
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">09:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">고마쓰 공항 도착, 입국</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">10:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">렌터카 인수 (영업소 셔틀). 7~8인승 4WD 미니밴, 스터드리스 확인</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">11:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">가나자와 오미초 시장 점심 (해산물 덮밥)</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">12:45</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">겐로쿠엔 유키즈리 산책 (약 1시간)</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">14:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">히가시차야가이 골목·카페</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">15:45</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">도야마로 출발 (호쿠리쿠 고속도로 약 1시간). 해 지기 전에 이동</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">17:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">간스이 공원 일루미네이션 + 스타벅스</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">18:30</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">도야마 시내 저녁 (흰새우·방어·도야마 블랙라멘), 다음 날 아침거리 장보기</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">09:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">고마쓰 공항 도착 (KE2189), 입국</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">10:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50"><b>렌터카 ① 인수</b> (도요타 고마쓰공항점, 노아 HEV 4WD). 스터드리스 확인하고 10:15 출발</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">11:30</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">시라카와고 도착 (호쿠리쿠→도카이호쿠리쿠 고속도로 약 1시간 15분). 점심 + 오기마치 산책, 시로야마 전망대</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">13:45</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">다카야마 옛 거리로 (약 50분). 산마치 거리 1시간 정도, 피곤하거나 눈이 많이 오면 생략</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">15:40</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">신히라유로 출발 (고속도로 내려 국도 158·471호 약 1시간). 해 지기(17시쯤) 전에 산길 통과</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">16:40</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50"><b>郷夢の宿 山ぼうし 체크인</b> (18시까지). 무료 전세 노천탕 2곳은 예약 없이 비어 있으면 입장, 이로리 방에서 저녁</p></div>
         </div>
-        <p style="margin: 0; font-size: 15px; line-height: 1.55; background: #EEF2F6; border-radius: 10px; padding: 10px 14px"><b>숙소</b> 도야마 시내 에어비앤비 (5명 한 집)</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55; background: #E7F5EC; border-radius: 10px; padding: 10px 14px"><b>숙소 ✅ 예약 완료</b> 郷夢の宿 山ぼうし (신히라유 온천, 0578-89-2538). 5명이라 제일 넓은 방(3층 화양실) 가능한지 문의</p>
       </article>
 
-      <article style="background: #FFFFFF; border: 1px solid #DCE3EA; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+      <article id="day2" style="background: #FFFFFF; border: 1px solid #DCE3EA; border-left: 6px solid #C2410C; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
         <div style="display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center">
           <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 26px">1/23(토) · DAY 2</h3>
           <span style="font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: #13233A; color: #FFFFFF">5명</span>
         </div>
-        <p style="margin: 0; font-size: 16px; font-weight: 700; color: #3E4F63">도야마 → 우나즈키 (구로베 협곡) → 오마키 온천</p>
-        <a href="https://www.google.com/maps/dir/?api=1&amp;origin=富山駅&amp;destination=庄川峡遊覧船&amp;waypoints=宇奈月温泉駅&amp;travelmode=driving" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid #C2410C; color: #C2410C; text-decoration: none; font-size: 15px; font-weight: 700">구글 지도 길찾기<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+        <p style="margin: 0; font-size: 16px; font-weight: 700; color: #3E4F63">신히라유 → 신호다카 로프웨이 → 히라유노모리 → 도야마</p>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;origin=郷夢の宿%20山ぼうし&amp;destination=富岩運河環水公園&amp;waypoints=新穂高ロープウェイ%7Cひらゆの森&amp;travelmode=driving" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid #C2410C; color: #C2410C; text-decoration: none; font-size: 15px; font-weight: 700">구글 지도 길찾기<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">07:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">아침 설경 노천탕 (전세탕은 아침이 한산해요)</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">09:30</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">체크아웃 → 신호다카 로프웨이 (약 15~20분)</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">10:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50"><b>니시호타카구치 2,156m 전망대</b>. 왕복 3,800엔, 바람이 세면 운휴</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">12:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">오쿠히다에서 점심</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">12:45</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50"><b>히라유노모리 당일 입욕</b> (노천탕 16개, 1시간 정도)</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">14:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">도야마로 출발 (국도 471→41호 약 1시간 45분). 산길이라 해 있을 때 이동</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">17:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">간스이 공원 일루미네이션 + 스타벅스</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">18:30</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">도야마 시내 저녁 (흰새우·방어·도야마 블랙라멘)</p></div>
+        </div>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55; background: #EEF2F6; border-radius: 10px; padding: 10px 14px"><b>숙소 미정</b> 도야마 시내 에어비앤비 또는 호텔 (5명)</p>
+      </article>
+
+      <article id="day3" style="background: #FFFFFF; border: 1px solid #DCE3EA; border-left: 6px solid #15803D; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center">
+          <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 26px">1/24(일) · DAY 3</h3>
+          <span style="font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: #13233A; color: #FFFFFF">5명 · 마지막 밤</span>
+        </div>
+        <p style="margin: 0; font-size: 16px; font-weight: 700; color: #3E4F63">도야마 → 우나즈키 (구로베 협곡) → 가가 온천</p>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;origin=富山駅&amp;destination=片山津温泉&amp;waypoints=宇奈月温泉駅&amp;travelmode=driving" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid #15803D; color: #15803D; text-decoration: none; font-size: 15px; font-weight: 700">구글 지도 길찾기<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
         <div style="display: flex; flex-direction: column; gap: 8px">
           <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">08:45</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">도야마 출발 → 우나즈키 온천 (약 1시간)</p></div>
           <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">10:10</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">우나즈키역 접수 (20분 전부터). 역 앞 주차장 무료</p></div>
           <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">10:30</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50"><b>구로베 협곡 겨울 프리미엄 투어</b> (~12:00). 기관차 차고 견학 + 설경 속 토롯코 왕복, 1인 4,000엔</p></div>
           <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">12:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">우나즈키 온천 마을에서 점심</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">13:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">고마키 선착장으로 출발 (약 1시간 30분, 도나미IC 경유)</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">14:45</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">고마키 선착장 도착, 무료 주차장에 차 두고 하룻밤 짐만 챙기기</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">15:20</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50"><b>겨울 마지막 배</b> (30분). 이 배를 놓치면 못 들어가요</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">16:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">오마키 온천 체크인 → 설경 노천탕 → 가이세키 저녁</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">13:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">가가로 출발 (호쿠리쿠 고속도로 약 1시간 40분)</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">15:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">가가 숙소 체크인, 가타야마즈 시바야마가타 호숫가 산책</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">18:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">다섯이 마지막 저녁 → 2명 짐 정리, 일찍 자기</p></div>
         </div>
-        <p style="margin: 0; font-size: 15px; line-height: 1.55; background: #EEF2F6; border-radius: 10px; padding: 10px 14px"><b>숙소</b> 오마키 온천 료칸, 5명 한 방(5名1室) 문의. 1인 2만 2,000엔~ (1박 2식), 카드 불가라 엔화 현금 준비</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55; background: #EEF2F6; border-radius: 10px; padding: 10px 14px"><b>숙소 미정</b> 가가(가타야마즈 근처) 3박 1/24~1/27. 공항까지 약 15분</p>
       </article>
 
-      <article style="background: #FFFFFF; border: 1px solid #DCE3EA; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-        <div style="display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center">
-          <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 26px">1/24(일) · DAY 3</h3>
-          <span style="font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: #13233A; color: #FFFFFF">5명 · 마지막 밤</span>
-        </div>
-        <p style="margin: 0; font-size: 16px; font-weight: 700; color: #3E4F63">오마키 → 고카야마 → 시라카와고 → 가가 온천</p>
-        <a href="https://www.google.com/maps/dir/?api=1&amp;origin=庄川峡遊覧船&amp;destination=片山津温泉&amp;waypoints=相倉合掌造り集落%7C菅沼合掌造り集落%7C白川郷&amp;travelmode=driving" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid #15803D; color: #15803D; text-decoration: none; font-size: 15px; font-weight: 700">구글 지도 길찾기<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
-        <div style="display: flex; flex-direction: column; gap: 8px">
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">09:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">체크아웃, 배로 고마키 선착장 복귀 (돌아오는 배 시간은 숙소에 확인)</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">10:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">고카야마 아이노쿠라로 (국도 156호 약 40분)</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">10:45</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">아이노쿠라 갓쇼즈쿠리 마을, 위쪽 전망 포인트에서 설경 사진</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">12:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">점심 · 고카야마 두부 정식 (갓쇼즈쿠리 식당 '고로베이' 등)</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">13:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">시라카와고 도착 (고카야마IC → 시라카와고IC). <b>라이트업 날이라 주차장 입장 15:00 마감, 17:00까지 퇴장</b></p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">13:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">오기마치 산책, 와다케 내부, 고헤이모치 간식</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">15:45</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">가가로 출발 (오야베토나미 JCT 경유 약 1시간 30분)</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">17:30</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">가가 숙소 체크인 → 다섯이 마지막 저녁 → 두 명 짐 정리</p></div>
-        </div>
-        <p style="margin: 0; font-size: 15px; line-height: 1.55; background: #EEF2F6; border-radius: 10px; padding: 10px 14px"><b>숙소</b> 가가(가타야마즈 근처) 에어비앤비 3박 1/24~1/27. 공항까지 약 15분. 라이트업 밤까지 남으면 눈길 밤 운전 1시간 반 + 다음 날 아침 비행기라 낮 관람으로 짰어요</p>
-      </article>
-
-      <article style="background: #FFFFFF; border: 1px solid #DCE3EA; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+      <article id="day4" style="background: #FFFFFF; border: 1px solid #DCE3EA; border-left: 6px solid #7C3AED; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
         <div style="display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center">
           <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 26px">1/25(월) · DAY 4</h3>
           <span style="font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: #F2B37C; color: #13233A">2명 귀국 · 3명</span>
         </div>
-        <p style="margin: 0; font-size: 16px; font-weight: 700; color: #3E4F63">공항 배웅 → 히미 → 아마하라시 해안 → 다카오카 → 가가</p>
+        <p style="margin: 0; font-size: 16px; font-weight: 700; color: #3E4F63">공항 배웅·렌터카 교체 → 히미 → 아마하라시 해안 → 다카오카 → 가가</p>
         <a href="https://www.google.com/maps/dir/?api=1&amp;origin=片山津温泉&amp;destination=片山津温泉&amp;waypoints=小松空港%7C氷見漁港%7C雨晴海岸%7C高岡大仏&amp;travelmode=driving" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid #7C3AED; color: #7C3AED; text-decoration: none; font-size: 15px; font-weight: 700">구글 지도 길찾기<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
         <div style="display: flex; flex-direction: column; gap: 8px">
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">08:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">고마쓰 공항에 2명 내려주기 (10:15 출발편)</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">08:45</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">히미로 출발 (약 1시간 20분)</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">07:40</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">숙소 출발 → 고마쓰 공항 (약 15분, 차에 쌓인 눈 털 시간 포함)</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">08:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50"><b>렌터카 ① 반납</b> (가득 주유). 2명은 KE2190 10:25 출발</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">08:30</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50"><b>렌터카 ② 인수</b> (아쿠아, 3명)</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">09:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">히미로 출발 (약 1시간 20분)</p></div>
           <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">10:30</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">히미 어항·히미 반야가이 시장 구경, 11시쯤 <b>겨울 방어</b> 점심 (회·방어 샤브샤브)</p></div>
           <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">13:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">아마하라시 해안 (약 15분). 순광인 오후라 맑으면 바다 너머 다테야마 연봉</p></div>
           <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">14:30</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">다카오카 시내 (약 20분). 도라에몽 트램, 옛 거리 카페</p></div>
           <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">16:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">다카오카 대불 (오후 4시쯤 조명 점등)</p></div>
           <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">16:45</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">가가 숙소로 (약 1시간 10분), 저녁</p></div>
         </div>
-        <p style="margin: 0; font-size: 15px; line-height: 1.55; background: #EEF2F6; border-radius: 10px; padding: 10px 14px"><b>숙소</b> 가가 에어비앤비 (연박). 하늘이 흐린 날이면 아마하라시는 빼고 다카오카에 시간을 더 써요</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55; background: #EEF2F6; border-radius: 10px; padding: 10px 14px"><b>숙소</b> 가가 (연박). 하늘이 흐린 날이면 아마하라시는 빼고 다카오카에 시간을 더 써요</p>
       </article>
 
-      <article style="background: #FFFFFF; border: 1px solid #DCE3EA; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+      <article id="day5" style="background: #FFFFFF; border: 1px solid #DCE3EA; border-left: 6px solid #B91C1C; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
         <div style="display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center">
           <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 26px">1/26(화) · DAY 5</h3>
           <span style="font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: #F2B37C; color: #13233A">3명</span>
@@ -208,34 +208,38 @@ a{color:#13233A}a:hover{color:#B4531A}
           <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">16:30</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">가타야마즈 시바야마가타 호숫가 산책, 맑으면 하쿠산 연봉 노을</p></div>
           <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">18:00</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">마지막 저녁 (겨울 게·노도구로), 주유, 짐 정리</p></div>
         </div>
-        <p style="margin: 0; font-size: 15px; line-height: 1.55; background: #EEF2F6; border-radius: 10px; padding: 10px 14px"><b>숙소</b> 가가 에어비앤비 (연박). 마지막 밤을 료칸으로 바꾸고 싶으면 이날만 가타야마즈·아와즈 온천 료칸으로</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.55; background: #EEF2F6; border-radius: 10px; padding: 10px 14px"><b>숙소</b> 가가 (연박). 마지막 밤을 료칸으로 바꾸고 싶으면 이날만 가타야마즈·아와즈 온천 료칸으로</p>
       </article>
 
-      <article style="background: #FFFFFF; border: 1px solid #DCE3EA; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+      <article id="day6" style="background: #FFFFFF; border: 1px solid #DCE3EA; border-left: 6px solid #475569; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
         <div style="display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center">
           <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 26px">1/27(수) · DAY 6</h3>
           <span style="font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: #F2B37C; color: #13233A">3명 귀국</span>
         </div>
+        <p style="margin: 0; font-size: 16px; font-weight: 700; color: #3E4F63">가가 숙소 → 고마쓰 공항</p>
         <a href="https://www.google.com/maps/dir/?api=1&amp;origin=片山津温泉&amp;destination=小松空港&amp;travelmode=driving" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid #475569; color: #475569; text-decoration: none; font-size: 15px; font-weight: 700">구글 지도 길찾기<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
         <div style="display: flex; flex-direction: column; gap: 8px">
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">07:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">체크아웃 (차에 쌓인 눈 털 시간 10분 더)</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">07:45</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">렌터카 반납 (가득 주유), 셔틀로 공항</p></div>
-          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">10:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">고마쓰 출발 → 인천 12:10</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">07:30</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">체크아웃 (차에 쌓인 눈 털 시간 10분 더)</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">08:15</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50"><b>렌터카 ② 반납</b> (가득 주유), 셔틀로 공항</p></div>
+          <div style="display: flex; gap: 14px; align-items: baseline"><p style="margin: 0; flex: 0 0 56px; font-size: 16px; font-weight: 700; color: #B4531A">10:25</p><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #2B3B50">KE2190 고마쓰 출발 → 인천 12:25</p></div>
         </div>
       </article>
 
       <div style="display: flex; flex-wrap: wrap; gap: 20px">
         <div style="flex: 1 1 360px; min-width: 0; background: #13233A; color: #FFFFFF; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
-          <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 26px">지금 예약할 것</h3>
-          <p style="margin: 0; font-size: 17px; line-height: 1.6"><b style="color: #F2B37C">렌터카</b> 1/22 오전 ~ 1/27 오전, 고마쓰 공항 인수·반납. 7~8인승 4WD + 스터드리스, 운전자 전원 등록</p>
-          <p style="margin: 0; font-size: 17px; line-height: 1.6"><b style="color: #F2B37C">오마키 온천</b> 1/23 5명 1실. 15:20 배 맞춰 체크인</p>
-          <p style="margin: 0; font-size: 17px; line-height: 1.6"><b style="color: #F2B37C">구로베 겨울 투어</b> 1/23 10:30회, 회당 선착순 47명, 5일 전 18:00 마감</p>
-          <p style="margin: 0; font-size: 17px; line-height: 1.6"><b style="color: #F2B37C">에어비앤비</b> 도야마 1/22 1박, 가가 1/24~27 3박</p>
+          <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 26px">예약 현황</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6">✅ <b style="color: #F2B37C">1/22 료칸</b> 郷夢の宿 山ぼうし (신히라유)</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6">✅ <b style="color: #F2B37C">렌터카 ①</b> 노아 HEV 1/22 10:00 ~ 1/25 08:00, 도요타 고마쓰공항점</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6">✅ <b style="color: #F2B37C">렌터카 ②</b> 아쿠아 1/25 08:30 ~ 1/27 08:15, 같은 영업소</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6">⬜ <b style="color: #F2B37C">1/23 도야마 숙소</b> 5명</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6">⬜ <b style="color: #F2B37C">1/24~27 가가 숙소 3박</b> 1/24만 5명, 이후 3명</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6">⬜ <b style="color: #F2B37C">구로베 겨울 투어</b> 1/24 10:30회, 회당 선착순 47명, 1/19(화) 18:00 마감</p>
         </div>
         <div style="flex: 1 1 360px; min-width: 0; background: #E8EDF3; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
           <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 26px">눈 오는 날 플랜 B</h3>
-          <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2B3B50"><b>1/23</b> 투어가 취소되면 우나즈키 온천 당일 입욕으로 바꾸고, 15:20 배만 지켜요.</p>
-          <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2B3B50"><b>1/24</b> 폭설 예보면 시라카와고는 빼고 고카야마만 보고 일찍 가가로. 다음 날 아침 2명 비행기가 우선이에요.</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2B3B50"><b>1/22</b> 눈이 많이 오면 다카야마는 빼고 시라카와고에서 바로 숙소로. 18시 넘을 것 같으면 숙소에 전화해요.</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2B3B50"><b>1/23</b> 로프웨이가 바람으로 멈추면 히라유노모리에서 느긋하게 쉬고 일찍 도야마로. 국도 41호는 해 있을 때 넘어요.</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2B3B50"><b>1/24</b> 투어가 취소되면 우나즈키 온천 당일 입욕 후 일찍 가가로. 다음 날 아침 2명 비행기가 우선이에요.</p>
           <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2B3B50"><b>1/25~26</b> 날씨 따라 두 날 순서를 바꿔도 돼요. 둘 다 가가 숙소에서 출발해요.</p>
         </div>
       </div>
@@ -248,14 +252,14 @@ a{color:#13233A}a:hover{color:#B4531A}
           <p style="margin: 0; flex: 1 1 150px; font-size: 21px; font-weight: 700; color: #B4531A; line-height: 1.4">1/24(일)<br>17:30–19:30</p>
           <div style="flex: 999 1 300px; display: flex; flex-direction: column; gap: 6px">
             <h3 style="margin: 0; font-size: 22px; font-weight: 700">시라카와고 라이트업</h3>
-            <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4F63">2027년엔 1/11·17·24·31 딱 4번. 완전 예약제라 마을 숙박, 지정 주차장 예약, 공식 투어 중 하나가 없으면 밤엔 마을에 못 들어가요. 우리는 다음 날 아침 비행기라 낮에 보고 일찍 빠지는 일정이에요(주차장 15:00 입장 마감, 17:00 퇴장).</p>
+            <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4F63">2027년엔 1/11·17·24·31 딱 4번. 완전 예약제라 마을 숙박, 지정 주차장 예약, 공식 투어 중 하나가 없으면 밤엔 마을에 못 들어가요. 우리는 라이트업이 아닌 1/22(금) 낮에 오쿠히다 가는 길에 들러요. 이날은 예약 없이 낮 관광이 가능해요.</p>
           </div>
         </div>
         <div style="background: #FFFFFF; border: 1px solid #DCE3EA; border-radius: 16px; padding: 22px 26px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: flex-start">
           <p style="margin: 0; flex: 1 1 150px; font-size: 21px; font-weight: 700; color: #B4531A; line-height: 1.4">1/23(토)<br>1/24(일)</p>
           <div style="flex: 999 1 300px; display: flex; flex-direction: column; gap: 6px">
             <h3 style="margin: 0; font-size: 22px; font-weight: 700">구로베 협곡 겨울 프리미엄 투어</h3>
-            <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4F63">겨울엔 쉬는 토롯코 열차를 주말에만 특별 운행해요. 우나즈키역~신야마비코 다리 약 530m 왕복, 성인 4,000엔. 각 회 5일 전 18:00 마감이에요.</p>
+            <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4F63">겨울엔 쉬는 토롯코 열차를 주말에만 특별 운행해요. 우나즈키역~신야마비코 다리 약 530m 왕복, 성인 4,000엔. 각 회 5일 전 18:00 마감이에요. 우리는 1/24(일) 10:30회예요.</p>
           </div>
         </div>
         <div style="background: #FFFFFF; border: 1px solid #DCE3EA; border-radius: 16px; padding: 22px 26px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: flex-start">
@@ -294,7 +298,7 @@ a{color:#13233A}a:hover{color:#B4531A}
         <article style="flex: 1 1 400px; min-width: 0; background: #FFFFFF; border: 1px solid #DCE3EA; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
           <img loading="lazy" src="images/shira.jpg" alt="눈 덮인 시라카와고 마을의 밤 풍경" style="width: 100%; height: 260px; object-fit: cover; display: block">
           <div style="padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
-            <p style="margin: 0; font-size: 15px; font-weight: 700; color: #B4531A">기후현 · 1/24(일) 라이트업</p>
+            <p style="margin: 0; font-size: 15px; font-weight: 700; color: #B4531A">기후현 · 1/22(금) 낮에 들러요</p>
             <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 28px; line-height: 1.25">시라카와고</h3>
             <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4F63">눈 덮인 갓쇼즈쿠리 마을에 불이 켜지는, 1년에 4번뿐인 밤. 후기는 "동화 같다"와 "너무 춥고 사람 많다"로 갈려요.</p>
             <p style="margin: 0; font-size: 15px; line-height: 1.55; background: #EEF2F6; border-radius: 10px; padding: 10px 14px">밤엔 완전 예약제, 기온 -10~0℃. 낮 관광은 예약 없이 가능해요.</p>
@@ -525,11 +529,11 @@ a{color:#13233A}a:hover{color:#B4531A}
         <h3 style="margin: 0; font-family: 'Noto Serif KR', serif; font-size: 30px">우리 일정의 온천</h3>
         <div style="display: flex; flex-wrap: wrap; gap: 24px">
           <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-            <p style="margin: 0; font-size: 16px; font-weight: 700; color: #F2B37C">1/23 료칸 1박</p>
-            <p style="margin: 0; font-size: 17px; line-height: 1.6">오마키 온천. 다섯이 한 방, 설경 노천탕과 가이세키.</p>
+            <p style="margin: 0; font-size: 16px; font-weight: 700; color: #F2B37C">1/22 료칸 1박 ✅</p>
+            <p style="margin: 0; font-size: 17px; line-height: 1.6">신히라유 郷夢の宿 山ぼうし. 무료 전세 노천탕 2곳, 이로리 방 저녁. 1/23 낮엔 히라유노모리 당일 입욕.</p>
           </div>
           <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-            <p style="margin: 0; font-size: 16px; font-weight: 700; color: #F2B37C">1/23 낮 대안</p>
+            <p style="margin: 0; font-size: 16px; font-weight: 700; color: #F2B37C">1/24 낮 대안</p>
             <p style="margin: 0; font-size: 17px; line-height: 1.6">구로베 투어가 눈으로 취소되면 우나즈키 온천 당일 입욕으로.</p>
           </div>
           <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
@@ -547,5 +551,30 @@ a{color:#13233A}a:hover{color:#B4531A}
   </div>
 </div>
 
+<script>
+(function(){
+  var btns = Array.prototype.slice.call(document.querySelectorAll('[data-route-btn]'));
+  var all = document.getElementById('route-all');
+  function set(b, on){
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.style.opacity = on ? '1' : '0.45';
+    b.style.background = on ? '#FFFFFF' : '#F1F5F9';
+    var g = document.querySelector('[data-route="' + b.getAttribute('data-route-btn') + '"]');
+    if (g) g.style.display = on ? '' : 'none';
+  }
+  function sync(){
+    var anyOn = btns.some(function(b){ return b.getAttribute('aria-pressed') === 'true'; });
+    all.textContent = anyOn ? '전체 끄기' : '전체 켜기';
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){ set(b, b.getAttribute('aria-pressed') !== 'true'); sync(); });
+  });
+  all.addEventListener('click', function(){
+    var anyOn = btns.some(function(b){ return b.getAttribute('aria-pressed') === 'true'; });
+    btns.forEach(function(b){ set(b, !anyOn); });
+    sync();
+  });
+})();
+</script>
 </body>
 </html>
