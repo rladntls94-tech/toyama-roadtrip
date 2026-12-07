@@ -560,5 +560,19 @@ a{color:#13233A}a:hover{color:#B4531A}
   });
 })();
 </script>
+<script id="pin-js">
+(function(){
+  document.querySelectorAll('#plan svg a[href]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var url = a.getAttribute('href');
+      e.preventDefault();
+      var w = null;
+      try { w = window.open(url, '_blank'); } catch (err) {}
+      if (w) { try { w.opener = null; } catch (err) {} }
+      else { window.location.href = url; }
+    });
+  });
+})();
+</script>
 </body>
 </html>
