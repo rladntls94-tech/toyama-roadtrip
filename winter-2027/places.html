@@ -82,7 +82,7 @@ main .wrap{padding-top:22px;padding-bottom:64px}
 
 <main>
   <div class="wrap">
-    <p class="legend">차 시간은 <b>가가 숙소(가타야마즈 근처)</b>와 <b>도야마역</b> 기준 대략이에요. 눈 오는 날은 30% 정도 더 잡아요. 입장료·영업시간은 바뀔 수 있으니 가기 전에 한 번 확인해요.</p>
+    <p class="legend">차 시간은 <b>가가·가타야마즈 근처</b>와 <b>도야마역</b> 기준 대략이에요. 눈 오는 날은 30% 정도 더 잡아요. 입장료·영업시간은 바뀔 수 있으니 가기 전에 한 번 확인해요.</p>
     <div class="grid" id="grid"></div>
     <p class="empty" id="empty" hidden>조건에 맞는 곳이 없어요. 필터를 풀어 보세요.</p>
   </div>
@@ -90,7 +90,7 @@ main .wrap{padding-top:22px;padding-bottom:64px}
 
 <script>
 const AREAS = ["가나자와·고마쓰","가가 온천","도야마 시내","구로베·우나즈키","쇼가와·고카야마·시라카와고","다카오카·히미"];
-const KINDS = ["볼거리","온천","먹거리","실내","료칸 후보"];
+const KINDS = ["볼거리","온천","먹거리","실내"];
 
 // snow: 눈·비 와도 즐길 만한 곳 / time: 머무는 시간 / kaga, toyama: 차로 대략
 const P = [
@@ -230,30 +230,6 @@ const P = [
    time:"1~1.5시간",cost:"2,500~5,000엔",kaga:"1시간 35분",toyama:"55분",snow:true,
    note:"반야가이엔 무료 족욕과 당일 온천 시설도 있어요. 아마하라시와 15분 거리.",
    rv:[["히미 방어 소개","https://m.blog.naver.com/toyamazing/221213887081"],["히미 시장 후기","https://blog.naver.com/inchan0920/223361480985"]]},
-
-  // 료칸 후보
-  {n:"오마키 온천 관광료칸",j:"大牧温泉観光旅館",a:4,k:["료칸 후보","온천"],img:"omaki.jpg",cr:"inoue1024jpn / Wikimedia Commons, CC BY 4.0",
-   d:"배로만 갈 수 있는 협곡 절벽 위 료칸 한 채. \"눈 오는 겨울에 가라\"는 후기가 많아요.",
-   time:"1박",cost:"1인 22,000엔~ (1박 2식)",kaga:"1시간 20분 + 배 30분",toyama:"50분 + 배 30분",snow:true,
-   note:"겨울 배는 고마키 출발 09:00·11:30·15:20. 카드 불가, 현금 준비. 카시키리(전세탕)는 없어요.",
-   rv:[["오마키 료칸 후기","https://blog.naver.com/paludier/223771484058"],["배 타고 간 후기","https://blog.naver.com/sogood16/223786615323"],["숙소 정보","https://www.japanican.com/ko-kr/hotel/japan/takaoka/omaki-spa-kanko-ryokan"]]},
-  {n:"산류테이 (우나즈키)",j:"宇奈月温泉 サン柳亭",a:3,k:["료칸 후보","온천"],
-   d:"우나즈키의 노천탕 료칸. 별채 카시키리 노천탕을 4~5명이 함께 쓸 수 있어요.",
-   time:"1박",cost:"1인 약 23,000엔 (1박 2식)",kaga:"2시간 15분",toyama:"1시간",snow:true,
-   note:"구로베 투어 전날 묵으면 아침이 여유로워요."},
-  {n:"유메쓰즈리 (쇼가와)",j:"庄川温泉 ゆめつづり",a:4,k:["료칸 후보","온천"],
-   d:"쇼가와 협곡 입구의 료칸. 고마키 선착장·고카야마와 가까워요.",
-   time:"1박",cost:"요금은 날짜별 확인",kaga:"1시간 15분",toyama:"45분",snow:true,
-   note:"오마키가 만실이면 대안. 1/24 고카야마 가는 길이 짧아져요."},
-  {n:"다타미 (야마시로)",j:"山代温泉 多々見",a:1,k:["료칸 후보","온천"],
-   d:"야마시로 온천의 작은 료칸. 카시키리 노천탕이 있어서 셋이 조용히 쓰기 좋아요.",
-   time:"1박",cost:"1인 16,500엔~",kaga:"15분",toyama:"1시간 30분",snow:true,
-   note:"가가 마지막 밤(1/26)을 료칸으로 바꾸고 싶을 때 후보. 고소유까지 걸어갈 수 있어요."},
-  {n:"다와라야 (야마나카)",j:"山中温泉 たわらや",a:1,k:["료칸 후보","온천"],
-   d:"가쿠센케이 계곡 옆 료칸. 큰 대욕장을 통째로 빌려주는 전세탕이 있어 셋이 함께 들어갈 수 있어요.",
-   time:"1박",cost:"요금은 날짜별 확인",kaga:"25분",toyama:"1시간 40분",snow:true,
-   note:"계곡 뷰 객실 후기가 좋아요.",
-   rv:[["계곡 뷰 료칸 후기","https://blog.naver.com/rudtin/224312018378"]]}
 ];
 
 const $ = s => document.querySelector(s);
