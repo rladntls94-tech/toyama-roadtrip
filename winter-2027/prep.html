@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>호쿠리쿠 1월 여행, 미리 할 일</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="호쿠리쿠 1월 여행, 미리 할 일">
+<meta property="og:description" content="예약·서류·짐까지 출발 전에 끝낼 것 체크리스트">
+<meta property="og:image" content="images/shira.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900&display=swap">
+<style>
+:root{--ink:#13233A;--sub:#3E4F63;--muted:#5B6B7D;--line:#DCE3EA;--bg:#F3F5F7;--accent:#B4531A;--sand:#F2B37C;--soft:#EEF2F6;--ok:#15803D}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:'Noto Sans KR',sans-serif;color:var(--ink)}
+a{color:var(--ink)}
+.hero{background:var(--ink);color:#fff}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.hero .wrap{padding-top:40px;padding-bottom:28px;display:flex;flex-direction:column;gap:14px}
+.eyebrow{margin:0;font-size:14px;font-weight:700;letter-spacing:.16em;color:var(--sand)}
+h1{margin:0;font-family:'Noto Serif KR',serif;font-weight:900;font-size:40px;line-height:1.2}
+.lead{margin:0;font-size:17px;line-height:1.65;color:#D5DEE8}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--sand);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;align-self:flex-start}
+.bar{position:sticky;top:0;z-index:5;background:rgba(243,245,247,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .wrap{padding-top:12px;padding-bottom:12px;display:flex;align-items:center;gap:14px}
+.meter{flex:1;height:10px;border-radius:999px;background:#DCE3EA;overflow:hidden}
+.meter span{display:block;height:100%;width:0;background:var(--ok);transition:width .25s}
+.count{margin:0;font-size:15px;font-weight:700;white-space:nowrap}
+main .wrap{padding-top:26px;padding-bottom:64px;display:flex;flex-direction:column;gap:34px}
+.group{display:flex;flex-direction:column;gap:12px}
+.group h2{margin:0;font-family:'Noto Serif KR',serif;font-size:27px;line-height:1.3}
+.group .when{margin:0;font-size:14px;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.item.done{background:#F1F8F3;border-color:#BFE0C9}
+.item.done .title{text-decoration:line-through;color:var(--muted)}
+.box{flex:0 0 30px;width:30px;height:30px;margin-top:1px;border-radius:8px;border:2px solid #9AA9B8;background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;font-weight:700;padding:0}
+.item.done .box{background:var(--ok);border-color:var(--ok)}
+.content{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.title{margin:0;font-size:18px;font-weight:700;line-height:1.45}
+.due{font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:#FCEBDD;color:#8A3A0E}
+.opt{font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--soft);color:var(--sub)}
+.desc{margin:0;font-size:15.5px;line-height:1.6;color:var(--sub)}
+.links{display:flex;flex-wrap:wrap;gap:7px}
+.btn{display:inline-flex;align-items:center;gap:5px;min-height:38px;padding:0 13px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:700;border:1px solid var(--ink);color:var(--ink);background:#fff}
+.btn.go{background:var(--ink);color:#fff}
+.memo{width:100%;min-height:40px;border:1px solid #C9D2DC;border-radius:10px;padding:8px 12px;font:15px 'Noto Sans KR',sans-serif;color:var(--ink);background:#FAFBFC}
+.free{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.free ul{margin:6px 0 0;padding-left:20px;font-size:15.5px;line-height:1.75;color:var(--sub)}
+.foot{margin:0;font-size:13.5px;line-height:1.6;color:var(--muted)}
+.reset{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #C9D2DC;background:#fff;font:500 14px 'Noto Sans KR',sans-serif;color:var(--sub);cursor:pointer;align-self:flex-start}
+@media (max-width:600px){h1{font-size:30px}.item{padding:14px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">HOKURIKU · WINTER 2027 · BEFORE YOU GO</p>
+    <h1>출발 전에 미리 할 일</h1>
+    <p class="lead">예약할 것, 서류, 연락할 곳, 챙길 짐을 마감이 빠른 순서로 모았어요. 끝낸 건 네모를 눌러 체크하고, 예약번호 같은 건 메모 칸에 적어 두세요. 체크와 메모는 <b>이 폰(브라우저)에만</b> 저장돼요.</p>
+    <a class="back" href="./">← 날짜별 일정 보기</a>
+  </div>
+</header>
+
+<div class="bar"><div class="wrap">
+  <div class="meter" aria-hidden="true"><span id="meterFill"></span></div>
+  <p class="count" id="count">0 / 0 완료</p>
+</div></div>
+
+<main><div class="wrap" id="list"></div></main>
+
+<script>
+const ARROW = '<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"></path></svg>';
+const air = (city, a, b) => `https://www.airbnb.co.kr/s/${city}/homes?checkin=${a}&checkout=${b}&adults=3`;
+
+const GROUPS = [
+  { when: "지금 바로 · 12월 안에", title: "숙소와 투어 예약", items: [
+    { id: "air0122", t: "에어비앤비 1/22(금) 다카야마", due: "가장 먼저", memo: true,
+      d: "옛 거리·다카야마역 근처, <b>무료 주차</b> 되는 곳. 금요일이고 겨울에도 인기라 제일 먼저 잡아요. 다음 날 아침 미야가와 아침시장까지 걸어갈 수 있으면 좋아요.",
+      l: [["에어비앤비에서 찾기", air("Takayama--Gifu--Japan", "2027-01-22", "2027-01-23"), 1]] },
+    { id: "air0124", t: "에어비앤비 1/24(일) 도야마 시내", due: "12월 안", memo: true,
+      d: "도야마역 근처, 무료 주차. 저녁에 간스이 공원까지 걸어가기 좋은 곳이면 더 좋아요. 다음 날 아마하라시까지 약 50분.",
+      l: [["에어비앤비에서 찾기", air("Toyama--Toyama--Japan", "2027-01-24", "2027-01-25"), 1]] },
+    { id: "air0125", t: "에어비앤비 1/25(월) 가나자와 시내", due: "12월 안", memo: true,
+      d: "히가시차야·오미초 시장 근처, 무료 주차. 다음 날 아침 8시 겐로쿠엔까지 가까워요. 가나자와 시내는 주차 안 되는 숙소가 특히 많아요.",
+      l: [["에어비앤비에서 찾기", air("Kanazawa--Ishikawa--Japan", "2027-01-25", "2027-01-26"), 1]] },
+    { id: "air0126", t: "에어비앤비 1/26(화) 가가·고마쓰", due: "12월 안", memo: true,
+      d: "고마쓰 공항까지 15~25분 이내, 무료 주차. 1/27 아침 7:30 출발, 8:15 렌터카 반납이에요.",
+      l: [["에어비앤비에서 찾기 (고마쓰)", air("Komatsu--Ishikawa--Japan", "2027-01-26", "2027-01-27"), 1],
+          ["가가 쪽으로 찾기", air("Kaga--Ishikawa--Japan", "2027-01-26", "2027-01-27"), 0]] },
+    { id: "kurobe", t: "구로베 협곡 겨울 투어 (1/24 13:30)", due: "마감 1/19(화) 18:00", opt: true, memo: true,
+      d: "넣을 거면 회차마다 정원이 작으니 예약이 열리는 대로 잡아요. 우나즈키역 1층 집합, 약 90분, 1인 4,000엔. 객차 난방이 없어요.",
+      l: [["투어 안내", "https://www.tetsudo.com/event/61971/", 1], ["체험기(일본어)", "https://www.info-toyama.com/articles/kanako-kurobepremiumtour", 0]] },
+    { id: "dinner", t: "1/22(금) 다카야마 히다규 저녁", due: "12월~1월 초", opt: true, memo: true,
+      d: "금요일 저녁이라 인기 있는 곳은 예약하는 게 안전해요. 옛 거리 근처로 잡으면 숙소까지 걸어서 돌아와요.",
+      l: [["다카야마 겨울 가이드", "https://www.tripstore.kr/blog/%EB%8B%A4%EC%B9%B4%EC%95%BC%EB%A7%88-%EA%B2%A8%EC%9A%B8-%EC%98%9B%EA%B1%B0%EB%A6%AC-%EC%84%A4%EA%B2%BD-%EB%AA%85%EC%86%8C", 0]] },
+  ]},
+  { when: "출발 2~3주 전 · 1월 초까지", title: "서류·차·연락", items: [
+    { id: "idp", t: "국제운전면허증 (운전할 사람 전원)", due: "1월 초까지",
+      d: "운전면허시험장이나 경찰서에서 발급해요. 일본에서는 <b>국제면허증 + 한국 면허증 원본</b>을 둘 다 갖고 있어야 해요.",
+      l: [["발급 안내 (도로교통공단)", "https://www.safedriving.or.kr", 0]] },
+    { id: "car", t: "렌터카 예약 내용 확인", due: "1월 초까지", memo: true,
+      d: "도요타 고마쓰공항점, 1/22 10:00 ~ 1/27 08:15. 확인할 것: <b>스터드리스 타이어</b>(가능하면 4WD), <b>운전자 전원 등록</b>, <b>ETC 카드 대여</b>(고속도로 매일 타요), 3명 큰 캐리어가 트렁크에 들어가는지." },
+    { id: "hodaka", t: "호다카소 야마노호텔에 미리 연락 (1/23)", due: "1월 초", memo: true,
+      d: "3명, <b>15시쯤 도착</b>(로프웨이 들렀다 감), 저녁 시간 맞추기. 카시키리탕은 체크인 때 신청해요. 혼욕 노천탕은 유아미(목욕 가운)를 빌릴 수 있어요.",
+      l: [["전화 0578-89-2004", "tel:+81578892004", 1], ["투숙 후기", "https://www.ikyu.com/ko-kr/00030706/review/", 0]] },
+    { id: "insure", t: "여행자보험", due: "출발 전",
+      d: "렌터카 운전에 눈길까지 있으니 들어 두세요. 3명 다." },
+    { id: "data", t: "eSIM 또는 포켓와이파이", due: "출발 전",
+      d: "구글 지도 내비로 다니니까 꼭 필요해요. 셋 다 eSIM이면 서로 떨어져도 연락돼요." },
+  ]},
+  { when: "출발 직전 · 1/19 ~ 1/21", title: "출국 준비", items: [
+    { id: "vjw", t: "Visit Japan Web 등록", due: "출발 전날까지",
+      d: "입국심사·세관 QR을 미리 만들어 두면 고마쓰 공항에서 빨라요. 3명 각자.",
+      l: [["Visit Japan Web", "https://www.vjw.digital.go.jp/", 1]] },
+    { id: "checkin", t: "KE2189 온라인 체크인", due: "출발 전날",
+      d: "1/22 인천 07:25 출발. 아침 일찍이라 공항 가는 교통편도 미리 정해 둬요.",
+      l: [["대한항공", "https://www.koreanair.com/", 0]] },
+    { id: "cash", t: "엔화 현금 준비", due: "출발 전",
+      d: "공중탕(기쿠노유·가타야마즈 소유), 주차장, 아침시장, 히라유노모리 등은 현금만 받는 곳이 있어요. 1인 2~3만 엔 정도면 넉넉해요." },
+    { id: "weather", t: "날씨·눈 예보 확인", due: "1/21 밤",
+      d: "1/22 시라카와고·다카야마, 1/23 오쿠히다에 폭설 예보면 '눈 오는 날 플랜 B'대로 움직여요.",
+      l: [["tenki.jp 날씨", "https://tenki.jp/", 0], ["플랜 B 보기", "./#plan", 0]] },
+  ]},
+  { when: "짐 쌀 때", title: "챙길 것", items: [
+    { id: "docs", t: "여권 · 한국 면허증 · 국제면허증 · 카드", d: "운전자는 면허증 두 개 모두. 렌터카 예약 확인 메일도 폰에 저장." },
+    { id: "shoes", t: "방수 겨울 신발 + 미끄럼 방지", d: "옛 거리·가쿠센케이 산책로·겐로쿠엔 길이 얼어 미끄러워요. 신발에 끼우는 스파이크가 있으면 좋아요." },
+    { id: "warm", t: "장갑 · 모자 · 핫팩 · 두꺼운 외투", d: "로프웨이 정상(2,156m)은 영하 10℃ 아래일 때가 많아요. 구로베 투어 객차도 난방이 없어요." },
+    { id: "towel", t: "수건 · 작은 목욕 가방", d: "에어비앤비 밤에는 온천이 없어서 매일 당일 온천을 가요. 공중탕은 수건이 유료인 곳이 많아요." },
+    { id: "battery", t: "보조배터리 · 차량용 충전기", d: "추우면 폰 배터리가 빨리 닳아요. 내비로 하루 종일 써요." },
+  ]},
+];
+
+const KEY = "hokuriku-prep-v1";
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function render() {
+  const root = document.getElementById("list");
+  root.innerHTML = GROUPS.map(g => `
+    <section class="group">
+      <p class="when">${g.when}</p>
+      <h2>${g.title}</h2>
+      ${g.items.map(it => {
+        const st = state[it.id] || {};
+        const links = (it.l || []).map(([t, u, go]) => {
+          const ext = /^https?:/.test(u);
+          return `<a class="btn${go ? " go" : ""}" href="${u}"${ext ? ' target="_blank" rel="noopener"' : ""}>${t}${ext ? ARROW : ""}</a>`;
+        }).join("");
+        return `<div class="item${st.done ? " done" : ""}" data-id="${it.id}">
+          <button class="box" type="button" aria-pressed="${!!st.done}" aria-label="${esc(it.t)} 완료 표시">${st.done ? "✓" : ""}</button>
+          <div class="content">
+            <div class="top"><p class="title">${it.t}</p>${it.due ? `<span class="due">${it.due}</span>` : ""}${it.opt ? '<span class="opt">선택</span>' : ""}</div>
+            <p class="desc">${it.d}</p>
+            ${links ? `<div class="links">${links}</div>` : ""}
+            ${it.memo ? `<input class="memo" type="text" placeholder="메모 (예약번호, 숙소 이름, 주소 등)" value="${esc(st.memo || "")}" aria-label="${esc(it.t)} 메모">` : ""}
+          </div>
+        </div>`;
+      }).join("")}
+    </section>`).join("") + `
+    <section class="group">
+      <p class="when">참고</p>
+      <h2>예약 없이 현장에서 되는 곳</h2>
+      <div class="free">
+        <ul>
+          <li>시라카와고 (1/22 낮은 라이트업 날이 아니라 예약 없이 관광)</li>
+          <li>신호다카 로프웨이 · 히라유노모리 당일 입욕 · 우나즈키 당일 온천</li>
+          <li>겐로쿠엔 · 히가시차야 · 고카야마 아이노쿠라 · 아마하라시 해안 · 히미 반야가이</li>
+          <li>야마나카 기쿠노유 · 가타야마즈 소유</li>
+        </ul>
+      </div>
+      <p class="foot">✅ 이미 끝난 것: 항공권(KE2189/KE2190), 렌터카, 1/23 호다카소 야마노호텔.<br>날짜·가격은 2026년 12월 기준이라 예약할 때 다시 확인해요.</p>
+      <button class="reset" type="button" id="reset">체크 모두 지우기</button>
+    </section>`;
+  update();
+}
+
+function update() {
+  const all = GROUPS.flatMap(g => g.items);
+  const done = all.filter(it => (state[it.id] || {}).done).length;
+  document.getElementById("count").textContent = `${done} / ${all.length} 완료`;
+  document.getElementById("meterFill").style.width = (all.length ? done / all.length * 100 : 0) + "%";
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest(".box");
+  if (b) {
+    const item = b.closest(".item"); const id = item.dataset.id;
+    state[id] = state[id] || {}; state[id].done = !state[id].done; save();
+    item.classList.toggle("done", state[id].done);
+    b.setAttribute("aria-pressed", state[id].done); b.textContent = state[id].done ? "✓" : "";
+    update(); return;
+  }
+  if (e.target.id === "reset") {
+    Object.keys(state).forEach(k => { if (state[k]) state[k].done = false; });
+    save(); render();
+  }
+});
+document.addEventListener("input", e => {
+  if (!e.target.classList.contains("memo")) return;
+  const id = e.target.closest(".item").dataset.id;
+  state[id] = state[id] || {}; state[id].memo = e.target.value; save();
+});
+
+render();
+</script>
+</body>
+</html>
